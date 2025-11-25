@@ -1,7 +1,3 @@
-# Privacy Policy for SentinelUA
-
-**Last Updated: November 16, 2025**
-
 ## Introduction
 
 SentinelUA ("we", "our", or "the app") is a mobile application designed to provide real-time ballistic missile and air raid alerts for Ukraine. We are committed to protecting your privacy and being transparent about how we handle your information.
@@ -77,15 +73,9 @@ For users in the European Union, our legal basis for processing data is:
 
 ## Contact Us
 
-SentinelUA is an open-source project designed to help protect lives during emergency situations. If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
+If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
 
-- **GitHub Repository**: https://github.com/AndriiShcher/SentinelUATest
 - **Email**: ais.useful.watch.llc@gmail.com
-
-## Data Protection Officer
-
-For privacy-related inquiries or to exercise your data rights, please contact:
-[Add contact information if required for your jurisdiction]
 
 ## Summary
 
